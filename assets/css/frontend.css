@@ -1,0 +1,49 @@
+.ci-eaa-skip-link {
+  position: absolute;
+  left: -9999px;
+  top: auto;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+}
+
+.ci-eaa-skip-link:focus {
+  position: fixed;
+  left: 12px;
+  top: 12px;
+  width: auto;
+  height: auto;
+  padding: 10px 16px;
+  background: #17324d;
+  color: #ffffff;
+  font-weight: 700;
+  border: 2px solid #e1a93a;
+  border-radius: 8px;
+  z-index: 999999;
+  text-decoration: none;
+}
+
+body.ci-eaa-focus-on a:focus-visible,
+body.ci-eaa-focus-on button:focus-visible,
+body.ci-eaa-focus-on input:focus-visible,
+body.ci-eaa-focus-on select:focus-visible,
+body.ci-eaa-focus-on textarea:focus-visible,
+body.ci-eaa-focus-on [tabindex]:focus-visible {
+  outline: 3px solid #17324d !important;
+  outline-offset: 2px !important;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  body.ci-eaa-reduced-motion *,
+  body.ci-eaa-reduced-motion *::before,
+  body.ci-eaa-reduced-motion *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+.ci-declaration-rgaa {
+  line-height: 1.65;
+}
